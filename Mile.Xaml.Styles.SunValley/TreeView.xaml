@@ -144,12 +144,12 @@
         </ResourceDictionary>
     </ResourceDictionary.ThemeDictionaries>
 
-    <GridLength x:Key="TreeViewItemHeight">Auto</GridLength>
+    <GridLength x:Key="TreeViewItemDataHeight">Auto</GridLength>
 
     <DataTemplate x:Key="DefaultTreeViewItemDataTemplate">
         <Grid>
             <Grid.RowDefinitions>
-              <RowDefinition Height="{StaticResource TreeViewItemHeight}" />
+              <RowDefinition Height="{StaticResource TreeViewItemDataHeight}" />
             </Grid.RowDefinitions>
             <TextBlock
                 HorizontalAlignment="Left"
