@@ -5,10 +5,10 @@
         <ResourceDictionary Source="ms-appx:///Styles/TreeView.xaml" />
     </ResourceDictionary.MergedDictionaries>
 
-    <Style BasedOn="{StaticResource DefaultListViewItemStyle}" TargetType="TreeViewItem" />
+    <Style BasedOn="{StaticResource DefaultTreeViewItemStyle}" TargetType="TreeViewItem" />
   
     <Style
-        x:Key="DefaultListViewItemStyle"
+        x:Key="DefaultTreeViewItemStyle"
         BasedOn="{StaticResource TreeViewItemStyle}"
         TargetType="TreeViewItem">
         <Setter Property="Padding" Value="0" />
